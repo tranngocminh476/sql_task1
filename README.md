@@ -4,7 +4,7 @@
 
 <img width="1919" height="1079" alt="1" src="https://github.com/user-attachments/assets/2e680b06-0962-4662-8f60-9c49ea9ccbe8" />
 
-2.Cấu hình cho SQL Server làm việc ở cổng động(Dynamic Port), TCP(36020):
+2.Cấu hình cho SQL Server làm việc ở cổng động(Dynamic Port), TCP(36050):
 
 <img width="1919" height="1078" alt="2" src="https://github.com/user-attachments/assets/d2e52841-3781-402b-9829-93c61b00aaaf" />
 
